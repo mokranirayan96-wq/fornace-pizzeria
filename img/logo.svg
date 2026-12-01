@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 56" width="200" height="56" role="img" aria-label="Fornace Pizzeria">
+  <circle cx="26" cy="28" r="22" fill="#d99a4e"/><circle cx="26" cy="28" r="17" fill="#c0392b"/><circle cx="26" cy="28" r="14" fill="#f4d03f"/>
+  <circle cx="20" cy="24" r="4" fill="#a3271f"/><circle cx="32" cy="30" r="4" fill="#a3271f"/><circle cx="22" cy="36" r="3" fill="#2f7d32"/>
+  <text x="56" y="34" font-family="'Bree Serif', Georgia, serif" font-size="28" fill="#8b1e1e">Fornace</text>
+  <text x="58" y="49" font-family="Arial, sans-serif" font-size="10" letter-spacing="4" fill="#2f6f3e">PIZZERIA</text>
+</svg>

@@ -1,0 +1,20 @@
+FOTOS REALES (opcional)
+=======================
+La web muestra por defecto las ilustraciones de img/pizzas/ e img/postres/.
+Si guardas aqui una foto con el nombre indicado, la web la usa automaticamente
+en lugar de la ilustracion. No hay que tocar el HTML.
+
+Formato: .jpg, cuadrada o casi (recomendado 800 x 800 px), de menos de 200 KB.
+Las fotos se recortan en circulo (pizzas) o con esquinas redondeadas (postres).
+
+Nombres de archivo:
+  margherita.jpg  marinara.jpg  cuatro-quesos.jpg  vegetal.jpg  pepperoni.jpg
+  diavola.jpg  prosciutto-e-funghi.jpg  barbacoa.jpg  burrata-y-rucula.jpg
+  quattro-stagioni.jpg  mediterranea.jpg
+  tiramisu.jpg  panna-cotta.jpg  helado.jpg  cafe.jpg
+  agua.jpg  refrescos.jpg  cerveza.jpg  vino.jpg  limonada.jpg
+
+Donde conseguirlas con licencia libre: Unsplash, Pexels o Pixabay (busca
+"pizza margherita", "tiramisu"...). Apunta en el apartado 5 de la memoria el
+autor, el enlace y la licencia de cada una. Las fotos de otras webs de
+restaurantes o de Google Imagenes NO se pueden usar sin permiso.

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio · Fornace Pizzería en Mutxamel</title>
+  <meta name="description" content="Fornace, pizzería artesana en Mutxamel. Descubre nuestras pizzas más pedidas, el horario y cómo llegar.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&amp;family=Nunito:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script>document.documentElement.classList.add("js");if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("anima");}</script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="inicio.html"><img src="img/logo.svg" alt="Fornace, pizzería artesana. Ir al inicio" width="200" height="56"></a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="inicio.html" aria-current="page">Inicio</a></li>
+          <li class="menu__grupo">
+            <button class="menu__sub-boton" type="button" aria-expanded="false" aria-haspopup="true">La carta</button>
+            <ul class="submenu">
+              <li><a href="paginas/pizzas.html">Pizzas</a></li>
+              <li><a href="paginas/bebidas.html">Bebidas y postres</a></li>
+            </ul>
+          </li>
+          <li><a href="paginas/nosotros.html">Nosotros</a></li>
+          <li><a href="paginas/contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <a class="boton cabecera__pedir" href="tel:+34600000000">Pedir: 600 000 000</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="portada">
+      <div class="contenedor">
+        <div class="portada__texto">
+          <h1>Bienvenido a Fornace</h1>
+          <p class="portada__lema">Pizzas artesanas al horno de leña en el corazón de Mutxamel. Para tomar aquí, recoger o llevarte a casa.</p>
+          <div class="botones">
+            <a class="boton" href="paginas/pizzas.html">Ver la carta</a>
+            <a class="boton boton--claro" href="paginas/contacto.html">Reservar mesa</a>
+          </div>
+        </div>
+        <div class="portada__pizza">
+          <img src="img/hero.svg" alt="Pizza de pepperoni recién salida del horno" width="200" height="200">
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="reveal">Las más pedidas</h2>
+        <p class="seccion__intro reveal">Tres pizzas que nunca fallan.</p>
+        <div class="carta">
+          <article class="pizza reveal">
+            <img src="img/fotos/margherita.jpg" alt="Pizza Margherita" width="200" height="200" loading="lazy" onerror="this.onerror=null;this.src='img/pizzas/margherita.svg'">
+            <div class="pizza__cuerpo">
+              <span class="pizza__etiqueta">Vegetariana</span>
+              <h3>Margherita</h3>
+              <p class="pizza__ingredientes">Tomate, mozzarella fior di latte y albahaca fresca</p>
+              <p class="pizza__precios"><span>Mediana <strong>8,50 €</strong></span> <span>Familiar <strong>13,00 €</strong></span></p>
+            </div>
+          </article>
+          <article class="pizza reveal">
+            <img src="img/fotos/pepperoni.jpg" alt="Pizza Pepperoni" width="200" height="200" loading="lazy" onerror="this.onerror=null;this.src='img/pizzas/pepperoni.svg'">
+            <div class="pizza__cuerpo">
+              <span class="pizza__etiqueta">Picante</span>
+              <h3>Pepperoni</h3>
+              <p class="pizza__ingredientes">Tomate, mozzarella y pepperoni ligeramente picante</p>
+              <p class="pizza__precios"><span>Mediana <strong>10,50 €</strong></span> <span>Familiar <strong>15,50 €</strong></span></p>
+            </div>
+          </article>
+          <article class="pizza reveal">
+            <img src="img/fotos/cuatro-quesos.jpg" alt="Pizza Cuatro quesos" width="200" height="200" loading="lazy" onerror="this.onerror=null;this.src='img/pizzas/cuatro-quesos.svg'">
+            <div class="pizza__cuerpo">
+              <span class="pizza__etiqueta">Vegetariana</span>
+              <h3>Cuatro quesos</h3>
+              <p class="pizza__ingredientes">Mozzarella, gorgonzola, parmesano y provolone</p>
+              <p class="pizza__precios"><span>Mediana <strong>11,00 €</strong></span> <span>Familiar <strong>16,00 €</strong></span></p>
+            </div>
+          </article>
+        </div>
+        <p class="carta__nota reveal"><a class="boton boton--secundario" href="paginas/pizzas.html">Ver toda la carta</a></p>
+      </div>
+    </section>
+
+    <section class="seccion seccion--clara">
+      <div class="contenedor">
+        <h2 class="reveal">Hacemos las cosas despacio</h2>
+        <div class="tarjetas">
+          <article class="tarjeta reveal">
+            <h3>Masa de 48 horas</h3>
+            <p>Reposa dos días para ser más ligera y digestiva.</p>
+          </article>
+          <article class="tarjeta reveal">
+            <h3>Horno de leña</h3>
+            <p>450 ºC y 90 segundos: borde tostado y centro jugoso.</p>
+          </article>
+          <article class="tarjeta reveal">
+            <h3>Conoce al equipo</h3>
+            <p>Una familia que lleva la pizza en la sangre. <a href="paginas/nosotros.html">Nuestra historia</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="reveal">Horario y cómo llegar</h2>
+        <div class="info">
+          <article class="tarjeta reveal">
+            <h3>Dónde estamos</h3>
+            <p>Avinguda Carlos Soler, 27<br>03110 Mutxamel (Alicante)</p>
+            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Avinguda+Carlos+Soler+27+Mutxamel" target="_blank" rel="noopener">Cómo llegar (se abre en otra pestaña)</a></p>
+          </article>
+          <article class="tarjeta reveal">
+            <h3>Horario</h3>
+            <p>Martes a domingo, de 19:30 a 23:30.<br>Lunes cerrado.</p>
+          </article>
+          <article class="tarjeta reveal">
+            <h3>Pedidos</h3>
+            <p>Llama al <a href="tel:+34600000000">600 000 000</a> o escríbenos desde la página de <a href="paginas/contacto.html">contacto</a>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion llamada">
+      <div class="contenedor reveal">
+        <h2>¿Pizza esta noche?</h2>
+        <p>Llama y te la tenemos lista en unos 15 minutos.</p>
+        <a class="boton" href="tel:+34600000000">Pedir ahora: 600 000 000</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div>
+        <h2>Fornace Pizzería</h2>
+        <p>Avinguda Carlos Soler, 27<br>03110 Mutxamel (Alicante)</p>
+        <p>Tel. <a href="tel:+34600000000">600 000 000</a><br><a href="mailto:info@fornace.example">info@fornace.example</a></p>
+      </div>
+      <div>
+        <h2>Horario</h2>
+        <p>Martes a domingo<br>19:30 a 23:30<br>Lunes cerrado</p>
+      </div>
+      <div>
+        <h2>Enlaces</h2>
+        <ul>
+          <li><a href="inicio.html">Inicio</a></li>
+          <li><a href="paginas/pizzas.html">Pizzas</a></li>
+          <li><a href="paginas/bebidas.html">Bebidas y postres</a></li>
+          <li><a href="paginas/nosotros.html">Nosotros</a></li>
+          <li><a href="paginas/contacto.html">Contacto</a></li>
+          <li><a href="paginas/legal.html">Aviso legal y privacidad</a></li>
+        </ul>
+      </div>
+      <p class="pie__legal">Proyecto ficticio con fines educativos. La pizzería, la carta, los precios y los datos de contacto no existen.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

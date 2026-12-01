@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto · Fornace Pizzería</title>
+  <meta name="description" content="Reserva mesa o haz tu pedido en Fornace. Dirección, teléfono, horario y formulario de contacto.">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&amp;family=Nunito:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <script>document.documentElement.classList.add("js");if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("anima");}</script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="../inicio.html"><img src="../img/logo.svg" alt="Fornace, pizzería artesana. Ir al inicio" width="200" height="56"></a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="../inicio.html">Inicio</a></li>
+          <li class="menu__grupo">
+            <button class="menu__sub-boton" type="button" aria-expanded="false" aria-haspopup="true">La carta</button>
+            <ul class="submenu">
+              <li><a href="pizzas.html">Pizzas</a></li>
+              <li><a href="bebidas.html">Bebidas y postres</a></li>
+            </ul>
+          </li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+      <a class="boton cabecera__pedir" href="tel:+34600000000">Pedir: 600 000 000</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="titulo-pagina">
+      <div class="contenedor">
+        <h1>Contacto</h1>
+        <p>Reserva mesa, haz tu pedido o pregúntanos lo que quieras.</p>
+      </div>
+    </section>
+
+    <div class="seccion">
+      <div class="contenedor">
+        <div class="info">
+          <article class="tarjeta reveal">
+            <h2>Dónde estamos</h2>
+            <p>Avinguda Carlos Soler, 27<br>03110 Mutxamel (Alicante)</p>
+            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Avinguda+Carlos+Soler+27+Mutxamel" target="_blank" rel="noopener">Cómo llegar (se abre en otra pestaña)</a></p>
+          </article>
+          <article class="tarjeta reveal">
+            <h2>Teléfono y correo</h2>
+            <p><a href="tel:+34600000000">600 000 000</a><br><a href="mailto:info@fornace.example">info@fornace.example</a></p>
+          </article>
+          <article class="tarjeta reveal">
+            <h2>Horario</h2>
+            <table class="horario">
+              <tr><th scope="row">Lunes</th><td>Cerrado</td></tr>
+              <tr><th scope="row">Martes a domingo</th><td>19:30 a 23:30</td></tr>
+            </table>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <section class="seccion seccion--clara">
+      <div class="contenedor">
+        <h2 class="reveal">Escríbenos</h2>
+        <form class="formulario reveal" action="mailto:info@fornace.example" method="post" enctype="text/plain">
+          <div class="formulario__campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+          </div>
+          <div class="formulario__campo">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" autocomplete="tel" required>
+          </div>
+          <div class="formulario__campo">
+            <label for="motivo">Quiero</label>
+            <select id="motivo" name="motivo">
+              <option value="mesa">Reservar mesa</option>
+              <option value="recoger">Hacer un pedido para recoger</option>
+              <option value="consulta">Hacer una consulta</option>
+            </select>
+          </div>
+          <div class="formulario__campo">
+            <label for="personas">Personas</label>
+            <input type="number" id="personas" name="personas" min="1" max="12" value="2">
+          </div>
+          <div class="formulario__campo formulario__campo--ancho">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Día, hora y lo que necesites"></textarea>
+          </div>
+          <div class="formulario__acepto">
+            <input type="checkbox" id="acepto" name="acepto" required>
+            <label for="acepto">He leído el <a href="legal.html">aviso legal y la política de privacidad</a>.</label>
+          </div>
+          <button class="boton" type="submit">Enviar mensaje</button>
+          <p class="formulario__aviso">Formulario de demostración: al ser un proyecto ficticio, se abrirá tu programa de correo.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div>
+        <h2>Fornace Pizzería</h2>
+        <p>Avinguda Carlos Soler, 27<br>03110 Mutxamel (Alicante)</p>
+        <p>Tel. <a href="tel:+34600000000">600 000 000</a><br><a href="mailto:info@fornace.example">info@fornace.example</a></p>
+      </div>
+      <div>
+        <h2>Horario</h2>
+        <p>Martes a domingo<br>19:30 a 23:30<br>Lunes cerrado</p>
+      </div>
+      <div>
+        <h2>Enlaces</h2>
+        <ul>
+          <li><a href="../inicio.html">Inicio</a></li>
+          <li><a href="pizzas.html">Pizzas</a></li>
+          <li><a href="bebidas.html">Bebidas y postres</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="legal.html">Aviso legal y privacidad</a></li>
+        </ul>
+      </div>
+      <p class="pie__legal">Proyecto ficticio con fines educativos. La pizzería, la carta, los precios y los datos de contacto no existen.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

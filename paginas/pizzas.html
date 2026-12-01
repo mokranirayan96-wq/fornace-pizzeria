@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pizzas · Fornace Pizzería</title>
+  <meta name="description" content="Carta completa de pizzas de Fornace con ingredientes y precios en tamaño mediana y familiar.">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&amp;family=Nunito:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <script>document.documentElement.classList.add("js");if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("anima");}</script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="../inicio.html"><img src="../img/logo.svg" alt="Fornace, pizzería artesana. Ir al inicio" width="200" height="56"></a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="../inicio.html">Inicio</a></li>
+          <li class="menu__grupo">
+            <button class="menu__sub-boton" type="button" aria-expanded="false" aria-haspopup="true">La carta</button>
+            <ul class="submenu">
+              <li><a href="pizzas.html" aria-current="page">Pizzas</a></li>
+              <li><a href="bebidas.html">Bebidas y postres</a></li>
+            </ul>
+          </li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <a class="boton cabecera__pedir" href="tel:+34600000000">Pedir: 600 000 000</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="titulo-pagina">
+      <div class="contenedor">
+        <h1>Nuestras pizzas</h1>
+        <p>Todas en dos tamaños: mediana (30 cm) y familiar (40 cm).</p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="grupo-carta">
+          <h2 class="reveal">Clásicas y vegetarianas</h2>
+          <div class="carta">
+          <article class="pizza reveal">
+            <img src="../img/fotos/margherita.jpg" alt="Pizza Margherita" width="200" height="200" loading="lazy" onerror="this.onerror=null;this.src='../img/pizzas/margherita.svg'">
+            <div class="pizza__cuerpo">
+              <span class="pizza__etiqueta">Vegetariana</span>
+              <h3>Margherita</h3>
+              <p class="pizza__ingredientes">Tomate, mozzarella fior di latte y albahaca fresca</p>
+              <p class="pizza__precios"><span>Mediana <strong>8,50 €</strong></span> <span>Familiar <strong>13,00 €</strong></span></p>
+            </div>
+          </article>
+          <article class="pizza reveal">
+            <img src="../img/fotos/marinara.jpg" alt="Pizza Marinara" width="200" height="200" loading="lazy" onerror="this.onerror=null;this.src='../img/pizzas/marinara.svg'">
+            <div class="pizza__cuerpo">
+              <span class="pizza__etiqueta">Vegana</span>
+              <h3>Marinara</h3>
+              <p class="pizza__ingredientes">Tomate, ajo, orégano y aceite de oliva virgen extra</p>
+              <p class="pizza__precios"><span>Mediana <strong>7,50 €</strong></span> <span>Familiar <strong>11,50 €</strong></span></p>
+            </div>
+          </article>
+          <article class="pizza reveal">
+            <img src="../img/fotos/cuatro-quesos.jpg" alt="Pizza Cuatro quesos" width="200" height="200" loading="lazy" onerror="this.onerror=null;this.src='../img/pizzas/cuatro-quesos.svg'">
+            <div class="pizza__cuerpo">
+              <span class="pizza__etiqueta">Vegetariana</span>
+              <h3>Cuatro quesos</h3>
+              <p class="pizza__ingredientes">Mozzarella, gorgonzola, parmesano y provolone</p>
+              <p class="pizza__precios"><span>Mediana <strong>11,00 €</strong></span> <span>Familiar <strong>16,00 €</strong></span></p>
+            </div>
+          </article>
+          <article class="pizza reveal">
+            <img src="../img/fotos/vegetal.jpg" alt="Pizza Vegetal" width="200" height="200" loading="lazy" onerror="this.onerror=null;this.src='../img/pizzas/vegetal.svg'">
+            <div class="pizza__cuerpo">
+              <span class="pizza__etiqueta">Vegetariana</span>
+              <h3>Vegetal</h3>
+              <p class="pizza__ingredientes">Tomate, mozzarella, pimiento verde, champiñón, aceitunas negras y cebolla morada</p>
+              <p class="pizza__precios"><span>Mediana <strong>10,00 €</strong></span> <span>Familiar <strong>15,00 €</strong></span></p>
+            </div>
+          </article>
+          </div>
+        </div>
+        <div class="grupo-carta">
+          <h2 class="reveal">De carne</h2>
+          <div class="carta">
+          <article class="pizza reveal">
+            <img src="../img/fotos/pepperoni.jpg" alt="Pizza Pepperoni" width="200" height="200" loading="lazy" onerror="this.onerror=null;this.src='../img/pizzas/pepperoni.svg'">
+            <div class="pizza__cuerpo">
+              <span class="pizza__etiqueta">Picante</span>
+              <h3>Pepperoni</h3>
+              <p class="pizza__ingredientes">Tomate, mozzarella y pepperoni ligeramente picante</p>
+              <p class="pizza__precios"><span>Mediana <strong>10,50 €</strong></span> <span>Familiar <strong>15,50 €</strong></span></p>
+            </div>
+          </article>
+          <article class="pizza reveal">
+            <img src="../img/fotos/diavola.jpg" alt="Pizza Diavola" width="200" height="200" loading="lazy" onerror="this.onerror=null;this.src='../img/pizzas/diavola.svg'">
+            <div class="pizza__cuerpo">
+              <span class="pizza__etiqueta">Picante</span>
+              <h3>Diavola</h3>
+              <p class="pizza__ingredientes">Tomate, mozzarella, salami picante y guindilla</p>
+              <p class="pizza__precios"><span>Mediana <strong>10,90 €</strong></span> <span>Familiar <strong>15,90 €</strong></span></p>
+            </div>
+          </article>
+          <article class="pizza reveal">
+            <img src="../img/fotos/prosciutto-e-funghi.jpg" alt="Pizza Prosciutto e funghi" width="200" height="200" loading="lazy" onerror="this.onerror=null;this.src='../img/pizzas/prosciutto-e-funghi.svg'">
+            <div class="pizza__cuerpo">
+              <h3>Prosciutto e funghi</h3>
+              <p class="pizza__ingredientes">Tomate, mozzarella, jamón cocido y champiñones</p>
+              <p class="pizza__precios"><span>Mediana <strong>10,50 €</strong></span> <span>Familiar <strong>15,50 €</strong></span></p>
+            </div>
+          </article>
+          <article class="pizza reveal">
+            <img src="../img/fotos/barbacoa.jpg" alt="Pizza Barbacoa" width="200" height="200" loading="lazy" onerror="this.onerror=null;this.src='../img/pizzas/barbacoa.svg'">
+            <div class="pizza__cuerpo">
+              <h3>Barbacoa</h3>
+              <p class="pizza__ingredientes">Mozzarella, pollo, cebolla morada y salsa barbacoa</p>
+              <p class="pizza__precios"><span>Mediana <strong>11,50 €</strong></span> <span>Familiar <strong>16,50 €</strong></span></p>
+            </div>
+          </article>
+          </div>
+        </div>
+        <div class="grupo-carta">
+          <h2 class="reveal">Especiales</h2>
+          <div class="carta">
+          <article class="pizza reveal">
+            <img src="../img/fotos/burrata-y-rucula.jpg" alt="Pizza Burrata y rúcula" width="200" height="200" loading="lazy" onerror="this.onerror=null;this.src='../img/pizzas/burrata-y-rucula.svg'">
+            <div class="pizza__cuerpo">
+              <span class="pizza__etiqueta">Vegetariana</span>
+              <h3>Burrata y rúcula</h3>
+              <p class="pizza__ingredientes">Tomate, burrata cremosa, rúcula y aceite de oliva virgen extra</p>
+              <p class="pizza__precios"><span>Mediana <strong>12,50 €</strong></span> <span>Familiar <strong>18,00 €</strong></span></p>
+            </div>
+          </article>
+          <article class="pizza reveal">
+            <img src="../img/fotos/quattro-stagioni.jpg" alt="Pizza Quattro stagioni" width="200" height="200" loading="lazy" onerror="this.onerror=null;this.src='../img/pizzas/quattro-stagioni.svg'">
+            <div class="pizza__cuerpo">
+              <h3>Quattro stagioni</h3>
+              <p class="pizza__ingredientes">Mozzarella, jamón curado, champiñones, alcachofa y aceitunas negras</p>
+              <p class="pizza__precios"><span>Mediana <strong>11,00 €</strong></span> <span>Familiar <strong>16,00 €</strong></span></p>
+            </div>
+          </article>
+          <article class="pizza reveal">
+            <img src="../img/fotos/mediterranea.jpg" alt="Pizza Mediterránea" width="200" height="200" loading="lazy" onerror="this.onerror=null;this.src='../img/pizzas/mediterranea.svg'">
+            <div class="pizza__cuerpo">
+              <span class="pizza__etiqueta">Vegetariana</span>
+              <h3>Mediterránea</h3>
+              <p class="pizza__ingredientes">Crema de garbanzo, tomate cherry, pepino, cebolla morada, aceitunas y feta</p>
+              <p class="pizza__precios"><span>Mediana <strong>10,50 €</strong></span> <span>Familiar <strong>15,50 €</strong></span></p>
+            </div>
+          </article>
+          </div>
+        </div>
+        <p class="carta__nota reveal">Masa sin gluten: suplemento de 2,50 €. Extras de ingredientes: 1,50 € cada uno. Consulta los alérgenos al hacer tu pedido.</p>
+      </div>
+    </section>
+
+    <section class="seccion llamada">
+      <div class="contenedor reveal">
+        <h2>¿Ya sabes cuál quieres?</h2>
+        <p>Llámanos y te la preparamos al momento.</p>
+        <a class="boton" href="tel:+34600000000">Pedir ahora: 600 000 000</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div>
+        <h2>Fornace Pizzería</h2>
+        <p>Avinguda Carlos Soler, 27<br>03110 Mutxamel (Alicante)</p>
+        <p>Tel. <a href="tel:+34600000000">600 000 000</a><br><a href="mailto:info@fornace.example">info@fornace.example</a></p>
+      </div>
+      <div>
+        <h2>Horario</h2>
+        <p>Martes a domingo<br>19:30 a 23:30<br>Lunes cerrado</p>
+      </div>
+      <div>
+        <h2>Enlaces</h2>
+        <ul>
+          <li><a href="../inicio.html">Inicio</a></li>
+          <li><a href="pizzas.html">Pizzas</a></li>
+          <li><a href="bebidas.html">Bebidas y postres</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="legal.html">Aviso legal y privacidad</a></li>
+        </ul>
+      </div>
+      <p class="pie__legal">Proyecto ficticio con fines educativos. La pizzería, la carta, los precios y los datos de contacto no existen.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

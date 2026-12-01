@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nosotros · Fornace Pizzería</title>
+  <meta name="description" content="La historia de Fornace: una familia, un horno de leña y mucha pasión por la pizza.">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&amp;family=Nunito:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <script>document.documentElement.classList.add("js");if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("anima");}</script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="../inicio.html"><img src="../img/logo.svg" alt="Fornace, pizzería artesana. Ir al inicio" width="200" height="56"></a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="../inicio.html">Inicio</a></li>
+          <li class="menu__grupo">
+            <button class="menu__sub-boton" type="button" aria-expanded="false" aria-haspopup="true">La carta</button>
+            <ul class="submenu">
+              <li><a href="pizzas.html">Pizzas</a></li>
+              <li><a href="bebidas.html">Bebidas y postres</a></li>
+            </ul>
+          </li>
+          <li><a href="nosotros.html" aria-current="page">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <a class="boton cabecera__pedir" href="tel:+34600000000">Pedir: 600 000 000</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="titulo-pagina">
+      <div class="contenedor">
+        <h1>Nosotros</h1>
+        <p>Una familia, un horno de leña y una sola obsesión: la pizza.</p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor dos-columnas">
+        <div class="reveal">
+          <h2>Solo hacemos pizzas</h2>
+          <p>En Fornace no hay carta interminable. Hacemos pizzas y las hacemos bien: masa con 48 horas de fermentación, tomate italiano, mozzarella fior di latte y un horno de leña que trabaja a 450 ºC.</p>
+          <p>Cada pizza se hace al momento y se hornea en apenas 90 segundos.</p>
+        </div>
+        <img class="reveal" src="../img/hero.svg" alt="Pizza de pepperoni" width="200" height="200" loading="lazy">
+      </div>
+    </section>
+
+    <section class="seccion seccion--clara">
+      <div class="contenedor">
+        <h2 class="reveal">Lo que nos importa</h2>
+        <div class="tarjetas">
+          <article class="tarjeta reveal"><h3>Tiempo</h3><p>La buena masa no se apresura: reposa dos días.</p></article>
+          <article class="tarjeta reveal"><h3>Producto</h3><p>Pocos ingredientes, pero los mejores que encontramos.</p></article>
+          <article class="tarjeta reveal"><h3>Cercanía</h3><p>Somos un negocio de barrio y queremos que vuelvas.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="reveal">Nuestra historia</h2>
+        <ul class="historia">
+          <li class="reveal"><strong>2019</strong><br>Una familia abre un pequeño local con un horno de leña traído de Nápoles.</li>
+          <li class="reveal"><strong>2021</strong><br>Nace la masa de 48 horas, que se convierte en la seña de identidad de la casa.</li>
+          <li class="reveal"><strong>2024</strong><br>Nos mudamos a un local más grande en Mutxamel para atender mejor los pedidos.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div>
+        <h2>Fornace Pizzería</h2>
+        <p>Avinguda Carlos Soler, 27<br>03110 Mutxamel (Alicante)</p>
+        <p>Tel. <a href="tel:+34600000000">600 000 000</a><br><a href="mailto:info@fornace.example">info@fornace.example</a></p>
+      </div>
+      <div>
+        <h2>Horario</h2>
+        <p>Martes a domingo<br>19:30 a 23:30<br>Lunes cerrado</p>
+      </div>
+      <div>
+        <h2>Enlaces</h2>
+        <ul>
+          <li><a href="../inicio.html">Inicio</a></li>
+          <li><a href="pizzas.html">Pizzas</a></li>
+          <li><a href="bebidas.html">Bebidas y postres</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="legal.html">Aviso legal y privacidad</a></li>
+        </ul>
+      </div>
+      <p class="pie__legal">Proyecto ficticio con fines educativos. La pizzería, la carta, los precios y los datos de contacto no existen.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
